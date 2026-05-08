@@ -7,7 +7,7 @@ Herramienta para descubrir todos los equipos conectados a la red local y mostrar
 Ejecuta este único comando en la Raspberry Pi:
 
 ```bash
-curl -sSL https://raw.githubusercontent.com/masespacio/escaneo-red-rpi/main/install.sh | bash
+curl -sSL https://raw.githubusercontent.com/leopitrera/escaneo-red-rpi/main/install.sh | bash
 ```
 
 Esto instala `arp-scan`, actualiza la base de datos de fabricantes, crea el script y añade un icono en el escritorio.
